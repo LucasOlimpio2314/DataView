@@ -38,12 +38,18 @@ src/app/
 git clone https://github.com/LucasOlimpio2314/DataView.git
 ```
 
-2. **Instale as dependências:**
+2. **Instale as dependências (front-end e API):**
 ```bash
 npm install
+cd backend && npm install && cd ..
 ```
 
-3. **Execute o servidor de desenvolvimento:**
+3. **Configure o banco:** copie `backend/.env.example` para `backend/.env` e preencha usuário e senha do MySQL. O `.env` não vai para o Git.
+```bash
+cp backend/.env.example backend/.env
+```
+
+4. **Execute a API e o front-end:**
 ```bash
 node backend/server.js
 ```
@@ -51,7 +57,7 @@ node backend/server.js
 ng serve
 ```
 
-4. **Acesse em:**  
+5. **Acesse em:**  
 `http://localhost:4200/`
 
 ## ✅ Requisitos
