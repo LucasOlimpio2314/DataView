@@ -67,14 +67,14 @@ ng serve
 
 ## 🤝 Integrantes do Projeto
 
-- **Karen de Moraes Teixeira** – RA: 924113300  
-- **Lucas Barreto Olimpio** – RA: 924100328  
-- **Lavínia Alves** – RA: 924112295  
-- **Viviane Souza** – RA: 924105503  
-- **Ana Lucia Soares de Oliveira** – RA: 324101704  
-- **Guilherme da Silva Ferreira** – RA: 924111677  
-- **Lucas Souza Monção Silva** – RA: 924111289  
-- **Heneique Castro dos Santos** – RA: 924117774  
+- **Karen de Moraes Teixeira**  
+- **Lucas Barreto Olimpio**  
+- **Lavínia Alves**  
+- **Viviane Souza**  
+- **Ana Lucia Soares de Oliveira**  
+- **Guilherme da Silva Ferreira**  
+- **Lucas Souza Monção Silva**  
+- **Heneique Castro dos Santos**  
 
 ## 📄 Licença
 
